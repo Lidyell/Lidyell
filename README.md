@@ -29,8 +29,6 @@ I plan to pursue a degree in **Software Engineering** or **Computer Science** an
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk\&logoColor=fff\&style=for-the-badge)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot\&logoColor=fff\&style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python\&logoColor=fff\&style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi\&logoColor=fff\&style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql\&logoColor=fff\&style=for-the-badge)
 
 ### 🔀 Version Control & Containerization
