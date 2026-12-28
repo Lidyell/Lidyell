@@ -8,7 +8,7 @@
 
 # Sobre mim
 
-Olá! Meu nome é **Lidyell**, tenho 18 anos e sou de Juazeiro do Norte, Ceará, Brasil. Sou formado em **Técnico em Informática**.
+Olá! Meu nome é **Lidyell**, tenho 18 anos e sou de Juazeiro do Norte, Ceará, Brasil. Sou formado em **Técnico em Informática** na Escola Profissionalizante Aderson Borges de Carvalho.
 
 Meu objetivo atual é me tornar um **Desenvolvedor Full Stack Júnior**, com foco em **Java (Spring Boot) e Python (FastAPI) para desenvolvimento Backend**, além de tecnologias modernas para Frontend, como **JavaScript, TypeScript, React, Next.js e Tailwind CSS**. Também estudo e desenvolvo aplicações utilizando **Node.js**.
 
